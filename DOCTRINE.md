@@ -6,6 +6,14 @@ This file is the method. It names no product, host, account, person, or private 
 
 Use it as the source for the foundry's skills. Do not paste it whole into every agent. A bloated always-on prompt hides the rules that matter. Load the section the stage needs.
 
+## Root doctrine
+
+This doctrine sits under the [Commander's Intent](https://github.com/shagghiesuperstar/commanders-intent) fabric. Section 9 of its [`SECURITY.md`](https://github.com/shagghiesuperstar/commanders-intent/blob/main/SECURITY.md#9-cloud-coding-agents), the cloud coding agent rules, is the floor for every agent the foundry runs.
+
+- Where this file is stricter, the stricter rule applies: model-family separation, a judge who never sees the builder's reasoning, third-party verification before any fix, hidden behavior scenarios, and no answer is never a pass.
+- Where this file is silent, section 9 applies: least-scope repo access, secrets injected from a vault, the kill switch, the audit trail, and proof of production by read-back.
+- Do not copy section 9 into the foundry's skills. Link it, so a change to the root reaches the foundry.
+
 ## The one rule
 
 Nothing is merge-ready until an independent party measured it against a spec written before the code, on the exact bytes under review, and a judge who never saw the builder's reasoning said so.

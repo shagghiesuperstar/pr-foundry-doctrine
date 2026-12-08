@@ -4,6 +4,10 @@ The engineering method behind the PR Foundry Grok Bot template: write the spec, 
 
 Author: [@pixelrainbownft](https://x.com/pixelrainbownft)
 
+## Root doctrine
+
+This is a sister of [Commander's Intent](https://github.com/shagghiesuperstar/commanders-intent). Its `SECURITY.md` section 9 (cloud coding agents) is the floor. This doctrine adds the stricter foundry rules on top. See the Root doctrine part of [`sections/00-intro.md`](sections/00-intro.md).
+
 ## Canonical file
 
 [`DOCTRINE.md`](DOCTRINE.md) is the canonical, complete text. The files in [`sections/`](sections/) are the same text split at each top-level `## ` heading so a bot can load one stage at a time. Concatenating them in order reproduces `DOCTRINE.md` byte for byte.
@@ -12,7 +16,7 @@ Author: [@pixelrainbownft](https://x.com/pixelrainbownft)
 
 | File | Heading |
 |---|---|
-| [`sections/00-intro.md`](sections/00-intro.md) | PR Foundry Engineering Doctrine; The one rule; What this foundry is for; What does not belong in this template |
+| [`sections/00-intro.md`](sections/00-intro.md) | PR Foundry Engineering Doctrine; Root doctrine; The one rule; What this foundry is for; What does not belong in this template |
 | [`sections/01-truth.md`](sections/01-truth.md) | 1. Truth |
 | [`sections/02-spec-before-code.md`](sections/02-spec-before-code.md) | 2. Spec before code |
 | [`sections/03-bitter-pill-bitter-lesson-compound-engineering.md`](sections/03-bitter-pill-bitter-lesson-compound-engineering.md) | 3. Bitter pill, bitter lesson, compound engineering |
@@ -34,7 +38,7 @@ Load the section the stage needs, not the whole file. As the doctrine itself say
 
 ## Template
 
-The link to the PR Foundry Grok Bot template will be added here later.
+The link to the PR Foundry Grok Bot template will be added here later. When the template ships, add it to the template table in the Commander's Intent [`FABRIC.md`](https://github.com/shagghiesuperstar/commanders-intent/blob/main/FABRIC.md) in the same release.
 
 ## License
 
